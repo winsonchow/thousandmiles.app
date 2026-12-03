@@ -521,6 +521,7 @@ blockquote.pull cite{display:block;margin-top:14px;font-style:normal;font-size:1
 .mcard .phbox{border:0;border-radius:0}
 .mcard .in{padding:20px 22px 24px}
 .mcard h3{margin-top:8px;font-size:20px;line-height:1.25}
+.mcard .dek{margin-top:10px;font-size:16px;line-height:1.45;color:var(--ink2)}
 .mcard .meta{margin-top:10px;font-size:14px;color:var(--ink2)}
 .mcard:hover h3{color:var(--accent-text)}
 @media (max-width:640px){.appshots{margin-left:0!important;margin-right:0!important}.byline .rt{margin-right:0}.byline .share{margin-left:auto}}

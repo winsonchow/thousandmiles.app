@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Private by design: what we can see, and what we can&#x27;t, Thousand Miles</title>
+<meta name="description" content="What stays on your iPhone, what Thousand Miles backs up, and why we can&#x27;t read your journal: encryption, the AI features and your controls.">
+<link rel="canonical" href="https://thousandmiles.app/blog/private-by-design">
+<meta name="apple-itunes-app" content="app-id=6804423331">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Thousand Miles">
+<meta property="og:title" content="Private by design: what we can see, and what we can&#x27;t">
+<meta property="og:description" content="What stays on your iPhone, what Thousand Miles backs up, and why we can&#x27;t read your journal: encryption, the AI features and your controls.">
+<meta property="og:url" content="https://thousandmiles.app/blog/private-by-design">
+<meta property="og:image" content="https://thousandmiles.app/images/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/images/icon-512.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="stylesheet" href="/css/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Private by design: what we can see, and what we can't", "description": "What stays on your iPhone, what Thousand Miles backs up, and why we can't read your journal: encryption, the AI features and your controls.", "datePublished": "2026-12-03", "dateModified": "2026-12-03", "author": {"@type": "Organization", "name": "Thousand Miles"}, "publisher": {"@type": "Organization", "name": "Thousand Miles", "logo": {"@type": "ImageObject", "url": "https://thousandmiles.app/images/icon-512.png"}}, "mainEntityOfPage": "https://thousandmiles.app/blog/private-by-design"}</script>
+<script>document.documentElement.classList.add('js')</script>
+<script src="/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="sentinel" aria-hidden="true"></div>
+
+<header class="hdr">
+  <div class="bar">
+    <a class="brand" href="/" aria-label="Thousand Miles, home"><img src="/images/icon-256.jpg" alt="" width="32" height="32"><span>Thousand Miles</span></a>
+    <nav class="tabs" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/blog" aria-current="page">Blog</a>
+      <a href="/newsroom">Newsroom</a>
+    </nav>
+    <a class="btn btn-primary get" href="https://apps.apple.com/app/id6804423331">Get the app</a>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <article class="art">
+    <header class="art-head">
+      <p class="art-cat"><a href="/blog">The basics</a><time datetime="2026-12-03">3 December 2026</time></p>
+      <h1>Private by design: what we can see, and what we can&#x27;t</h1>
+      <p class="dek">A health journal holds some of the most personal things you&#x27;ll ever write down. Here&#x27;s what stays on your iPhone, what we back up, and why we can&#x27;t read it.</p>
+      <div class="byline"><img class="av" src="/images/icon-256.jpg" alt="" width="40" height="40"><p><b>Thousand Miles</b></p><p class="rt">4 min read</p>
+        <button class="share needs-js" type="button" id="copyLink" aria-label="Copy a link to this article"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg>Copy link</button><span class="ok" id="copyStatus" role="status"></span>
+      </div>
+    </header>
+    <div class="art-body">
+
+<p>Thousand Miles is built on a simple promise: your journal is yours. Not in the small print, but in how the app works. Your Apple Health data stays on your iPhone. What you write is encrypted before it leaves your phone, with a key we never have. Here's how each part of that works, and where its limits are.</p>
+
+<h2>What stays on my iPhone?</h2>
+<p>Your Apple Health data, all of it. Workouts, sleep, heart rate, heart rate variability and the rest are read on your phone, used on your phone and never uploaded to us. Apple designed HealthKit so that an app has to ask for each kind of data, and you can change your answer at any time in the Health app.<a class="ref" href="#s1">1</a> If you use Thousand Miles on a second device, it reads that device's own Health data.</p>
+<p>Your readiness scores and recaps are worked out on your phone from that data, and they stay there. So do your workouts while they're under way: the sets wait on your phone until you finish.</p>
+
+<h2>What do you back up, and who can read it?</h2>
+<p>When you're signed in, what you write is backed up so it survives a new phone and reaches your other devices: your entries, notes, photos, the workouts you build, your morning check-ins and your goals. Before any of it leaves your iPhone, it's encrypted with AES-GCM, a standard published by the US National Institute of Standards and Technology,<a class="ref" href="#s2">2</a> using a 256-bit key made on your phone.</p>
+<p>That key is kept in your iCloud Keychain, which Apple protects with end-to-end encryption, so Apple can't read it either.<a class="ref" href="#s3">3</a> Your other devices signed in to the same Apple Account can open your journal. We can't. Our servers only ever hold the sealed copy.</p>
+<figure class="shotfig"><div class="appshots one"><img src="/blog/images/screen-8-entry-dark.jpg" alt="A run&#x27;s journal page in dark mode, with a harbour sunrise photo and how it felt." width="720" height="1564" loading="lazy"></div>
+<figcaption>An entry like this one, its photo and its note, is sealed on your phone before it's backed up.</figcaption></figure>
+<p>A few things are stored as they are, because the service needs them to work: when each row last changed and whether it was deleted, so your devices agree on the latest version; the colour of your profile card; how many AI estimates you've used; and, if you subscribe, which plan you have and when it renews. Apple handles payment, so we never see your card.</p>
+
+<h2>What if I lose my phone?</h2>
+<p>Your journal comes back on a new iPhone once iCloud Keychain is on there. For a device without it, you can make a recovery code. It's made on your phone and shown to you once; we keep only a copy of your key locked under that code, which we can't open.</p>
+<p>That's the honest trade of encryption like this. If you lost every device, your iCloud Keychain and your recovery code together, we couldn't recover your entries for you, because we never had the key. Keep the code somewhere safe.</p>
+
+<h2>What happens when I use the AI features?</h2>
+<p>Thousand Miles can estimate a meal's nutrition from a photo or a sentence, and with Plus it can build a workout around your goal and read back your week of meals. These use Claude, by Anthropic. The first time, before anything is sent, the app names Claude and asks for your permission. You can turn AI features off at any time in Profile.</p>
+<p>Each one sends only what it needs, and only when you tap. A meal estimate sends that meal's description and its photos, up to three. Building a workout sends what you typed or picked, and never your Health data, readiness or training history; your phone fills in the weights and paces itself. Your week at the table sends the meals you logged that week. No account identifier goes with any of them, our server doesn't keep what was sent or the answer, and Anthropic doesn't train its models on it.<a class="ref" href="#s4">4</a></p>
+
+<h2>What don't you do?</h2>
+<p>We don't sell your data. We don't share your health data with advertisers or data brokers. And we don't collect usage analytics. If we ever add them, they'll be off until you turn them on, and they'll never include your health data or what you write.</p>
+
+<h2>Where is my data held?</h2>
+<p>Our servers run on Supabase in Singapore,<a class="ref" href="#s5">5</a> and Thousand Miles is operated from Singapore under the Personal Data Protection Act 2012.<a class="ref" href="#s6">6</a> Requests to the AI features are processed by Anthropic, which may happen outside your country, including in the United States.</p>
+
+<h2>What can I control?</h2>
+<p>All of it. You can change what Thousand Miles reads from Apple Health at any time in the Health app. You can export a copy of everything you've written from Profile. And you can delete your account in the app: your rows, your stored photos and the key on your devices go at once, and our backups age out within 30 days.</p>
+<p>The full details are in our <a href="/privacy">privacy policy</a>.<a class="ref" href="#s7">7</a> If you have a question, write to <a href="mailto:privacy@thousandmiles.app">privacy@thousandmiles.app</a>.</p>
+
+      <section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol><li id="s1">Apple Developer, “Protecting user privacy”, HealthKit documentation. <a href="https://developer.apple.com/documentation/healthkit/protecting-user-privacy">developer.apple.com/documentation/healthkit/protecting-user-privacy</a></li><li id="s2">NIST, SP 800-38D, “Recommendation for Block Cipher Modes of Operation: Galois/Counter Mode (GCM) and GMAC”, 2007. <a href="https://csrc.nist.gov/pubs/sp/800/38/d/final">csrc.nist.gov/pubs/sp/800/38/d/final</a></li><li id="s3">Apple Support, “iCloud data security overview”. <a href="https://support.apple.com/en-us/102651">support.apple.com/en-us/102651</a></li><li id="s4">Anthropic, Commercial Terms of Service. <a href="https://www.anthropic.com/legal/commercial-terms">anthropic.com/legal/commercial-terms</a></li><li id="s5">Supabase, “Available regions”. <a href="https://supabase.com/docs/guides/platform/regions">supabase.com/docs/guides/platform/regions</a></li><li id="s6">Singapore Statutes Online, Personal Data Protection Act 2012. <a href="https://sso.agc.gov.sg/Act/PDPA2012">sso.agc.gov.sg/Act/PDPA2012</a></li><li id="s7">Thousand Miles, Privacy Policy, last updated 24 November 2026. <a href="https://thousandmiles.app/privacy">thousandmiles.app/privacy</a></li></ol></section>
+      <p class="revised">Published 3 December 2026.</p>
+    </div>
+  </article>
+  <section class="more-from" aria-labelledby="more-h">
+    <div class="wrap">
+      <h2 id="more-h">More from the blog</h2>
+      <div class="mgrid"><a class="mcard" href="/blog/one-step-further"><div class="in"><p class="kicker">From the founder</p><h3>One step further, every day: why I built Thousand Miles</h3><p class="meta">3 December 2026</p></div></a></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><div class="fbrand"><img src="/images/icon-256.jpg" alt="" width="36" height="36" loading="lazy">Thousand Miles</div><p>A health journal for iPhone. Go the distance, your way.</p></div>
+      <div><h2>App</h2><ul>
+        <li><a href="/privacy">Privacy Policy</a></li>
+        <li><a href="/terms">Terms of Service</a></li>
+        <li><a href="/support">Support</a></li>
+      </ul></div>
+      <div><h2>Company</h2><ul>
+        <li><a href="/blog" aria-current="page">Blog</a></li>
+        <li><a href="/newsroom">Newsroom</a></li>
+        <li><a href="https://apps.apple.com/app/id6804423331">App Store</a></li>
+      </ul></div>
+      <div><h2>Contact</h2><ul>
+        <li><a href="mailto:press@thousandmiles.app">Press: Winson Chow</a></li>
+        <li><a href="mailto:support@thousandmiles.app">support@thousandmiles.app</a></li>
+      </ul></div>
+    </div>
+    <p class="copy">© 2026 Winson Chow Wei Xin, Singapore</p>
+  </div>
+</footer>
+<script>
+(function(){{var b=document.getElementById('copyLink');if(!b)return;var s=document.getElementById('copyStatus');
+b.addEventListener('click',function(){{navigator.clipboard.writeText(location.href.split('#')[0]).then(function(){{s.textContent='Link copied';setTimeout(function(){{s.textContent=''}},2400)}},function(){{s.textContent='Couldn\u2019t copy'}})}})}})();
+</script>
+</body>
+</html>
