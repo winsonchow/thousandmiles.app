@@ -28,10 +28,10 @@
   const card = $('#rcard');
   if (card) {
     const zones = {
-      1: ['Rest today', 'Recover', '12.5%'],
+      1: ['Rest today', 'Rest', '12.5%'],
       2: ['Take a lighter day', 'Easy', '37.5%'],
       3: ['Good to go', 'Ready', '62.5%'],
-      4: ['Good day for a big effort', 'Primed', '87.5%'],
+      4: ['Good day for a big effort', 'Go for it', '87.5%'],
     };
     const head = $('#rhead'), word = $('#zword'), buttons = card.querySelectorAll('.zones button');
     buttons.forEach(b => b.addEventListener('click', () => {
