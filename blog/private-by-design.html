@@ -7,15 +7,15 @@
 <meta name="description" content="What stays on your iPhone, what Thousand Miles backs up, and why we can&#x27;t read your journal: encryption, the AI features and your controls.">
 <link rel="canonical" href="https://thousandmiles.app/blog/private-by-design">
 <meta name="apple-itunes-app" content="app-id=6804423331">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F4F5F9">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Thousand Miles">
 <meta property="og:title" content="Private by design: what we can see, and what we can&#x27;t">
 <meta property="og:description" content="What stays on your iPhone, what Thousand Miles backs up, and why we can&#x27;t read your journal: encryption, the AI features and your controls.">
 <meta property="og:url" content="https://thousandmiles.app/blog/private-by-design">
 <meta property="og:image" content="https://thousandmiles.app/images/og.png">
+<meta property="og:image:alt" content="Thousand Miles. See the story behind your numbers. The Insights screen on an iPhone, with a card that says sleep carried your week.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
@@ -30,16 +30,14 @@
 <a class="skip" href="#main">Skip to content</a>
 <div class="sentinel" aria-hidden="true"></div>
 
-<header class="hdr">
-  <div class="bar">
-    <a class="brand" href="/" aria-label="Thousand Miles, home"><img src="/images/icon-256.jpg" alt="" width="32" height="32"><span>Thousand Miles</span></a>
-    <nav class="tabs" aria-label="Main">
-      <a href="/">Home</a>
-      <a href="/blog" aria-current="page">Blog</a>
-      <a href="/newsroom">Newsroom</a>
-    </nav>
-    <a class="btn btn-primary get" href="https://apps.apple.com/app/id6804423331">Get the app</a>
-  </div>
+<header class="mhd">
+  <nav class="mnav" aria-label="Main">
+    <a class="br" href="/">Thousand Miles</a>
+    <a href="/">Home</a>
+    <a href="/blog" aria-current="true">Articles</a>
+    <a href="/newsroom">Newsroom</a>
+    <a class="mget" href="https://apps.apple.com/app/id6804423331">Get the app</a>
+  </nav>
 </header>
 
 <main id="main" tabindex="-1">
@@ -63,8 +61,8 @@
 <h2>What do you back up, and who can read it?</h2>
 <p>When you're signed in, what you write is backed up so it survives a new phone and reaches your other devices: your entries, notes, photos, the workouts you build, your morning check-ins and your Journeys. Before any of it leaves your iPhone, it's encrypted with AES-GCM, a standard published by the US National Institute of Standards and Technology,<a class="ref" href="#s2">2</a> using a 256-bit key made on your phone.</p>
 <p>That key is kept in your iCloud Keychain, which Apple protects with end-to-end encryption, so Apple can't read it either.<a class="ref" href="#s3">3</a> Your other devices signed in to the same Apple Account can open your journal. We can't. Our servers only ever hold the sealed copy.</p>
-<figure class="shotfig"><div class="appshots one"><img src="/blog/images/screen-8-entry-dark.jpg" alt="A run&#x27;s journal page in dark mode, with a harbour sunrise photo and how it felt." width="720" height="1564" loading="lazy"></div>
-<figcaption>An entry like this one, its photo and its note, is sealed on your phone before it's backed up.</figcaption></figure>
+<figure class="shotfig"><div class="appshots one"><img src="/images/app-1.2/n-p-mood.webp" alt="A mood in 1.2: Pleasant, proud and calm, with a few written lines about the day." width="640" height="1391" loading="lazy"></div>
+<figcaption>An entry like this one is sealed on your phone before it's backed up.</figcaption></figure>
 <p>A few things are stored as they are, because the service needs them to work: when each row last changed and whether it was deleted, so your devices agree on the latest version; the colour of your profile card; how many AI estimates you've used; and, if you subscribe, which plan you have and when it renews. Apple handles payment, so we never see your card.</p>
 
 <h2>What if I lose my phone?</h2>
@@ -97,27 +95,13 @@
   </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="fgrid">
-      <div><div class="fbrand"><img src="/images/icon-256.jpg" alt="" width="36" height="36" loading="lazy">Thousand Miles</div><p>A health journal for iPhone. Go the distance, your way.</p></div>
-      <div><h2>App</h2><ul>
-        <li><a href="/privacy">Privacy Policy</a></li>
-        <li><a href="/terms">Terms of Service</a></li>
-        <li><a href="/support">Support</a></li>
-      </ul></div>
-      <div><h2>Company</h2><ul>
-        <li><a href="/blog" aria-current="page">Blog</a></li>
-        <li><a href="/newsroom">Newsroom</a></li>
-        <li><a href="https://apps.apple.com/app/id6804423331">App Store</a></li>
-      </ul></div>
-      <div><h2>Contact</h2><ul>
-        <li><a href="mailto:press@thousandmiles.app">Press: Winson Chow</a></li>
-        <li><a href="mailto:support@thousandmiles.app">support@thousandmiles.app</a></li>
-      </ul></div>
-    </div>
-    <p class="copy">© 2026 Winson Chow Wei Xin, Singapore</p>
+<footer class="mft">
+  <div class="mftg">
+    <div><p class="mb"><img src="/images/icon-256.jpg" alt="" width="36" height="36" loading="lazy">Thousand Miles</p><p>A health journal for iPhone.</p></div>
+    <div><b>Read</b><a href="/blog">Articles</a><a href="/newsroom">Newsroom</a></div>
+    <div><b>Help</b><a href="/support">Support</a><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Service</a></div>
   </div>
+  <p class="mfc">© 2026 Winson Chow Wei Xin, Singapore.</p>
 </footer>
 <script>
 (function(){{var b=document.getElementById('copyLink');if(!b)return;var s=document.getElementById('copyStatus');
